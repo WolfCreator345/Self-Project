@@ -17,3 +17,10 @@ To rebuild after changing the shelf sizes (`PER_SHELF`, `PER_SHELF_SLIM`, `SHELV
 ```bash
 python3 scripts/build.py "CAT. Lib. NFSUBBS.xlsx" NFSU-BBS-Library-Catalogue-Barcoded.xlsx
 ```
+
+## On the website
+
+The catalogue was imported into the library website on 21 December 2026 (744 titles, 1,242 copies, sample books removed).
+Each copy's rack unit and shelf on the site match the workbook. To re-import after a change, run
+`scripts/make_import.py` and have an administrator send the batches to the site's `nfsu-library/v1/import` route;
+copies are matched on barcode, so nothing is duplicated.
